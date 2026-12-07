@@ -23,7 +23,7 @@ jobs:
 
       - name: Generate stats, languages and trophies SVGs
         env:
-          GH_USER: shabii804
+          GH_USER: shoaibarshad80
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_stats.py
 
@@ -43,7 +43,7 @@ jobs:
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: shabii804
+          github_user_name: shoaibarshad80
           outputs: |
             dist/github-snake-dark.svg?palette=github-dark
 

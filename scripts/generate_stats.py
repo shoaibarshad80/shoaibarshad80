@@ -4,7 +4,7 @@ import datetime as dt
 import json, os, sys, urllib.request
 from collections import Counter
 
-USER = os.environ.get("GH_USER", "shabii804")
+USER = os.environ.get("GH_USER", "shoaibarshad80")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
 os.makedirs(OUT, exist_ok=True)

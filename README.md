@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Shoaib Arshad - Full Stack, Desktop, Mobile and Database Developer" />
 
 <a href="https://linkedin.com/in/shoaib-arshad-24200339b"><img src="assets/social-linkedin.svg" width="40" alt="LinkedIn" /></a>&nbsp;
-<a href="https://github.com/shabii804"><img src="assets/social-github.svg" width="40" alt="GitHub" /></a>&nbsp;
+<a href="https://github.com/shoaibarshad80"><img src="assets/social-github.svg" width="40" alt="GitHub" /></a>&nbsp;
 <a href="https://shoaibarshad-seven.vercel.app"><img src="assets/social-portfolio.svg" width="40" alt="Portfolio" /></a>&nbsp;
 <a href="https://instagram.com/shoaib_arshad80"><img src="assets/social-instagram.svg" width="40" alt="Instagram" /></a>&nbsp;
 <a href="https://facebook.com/profile.php?id=61594993012281"><img src="assets/social-facebook.svg" width="40" alt="Facebook" /></a>
@@ -36,19 +36,19 @@ Remote intern at **Developer Hub Corporation** · Open to internships, freelance
 <b>💸 SpendSmart</b><br/>
 <sub>Expense tracker with budgets and insights</sub><br/>
 <sub><code>Flutter</code> <code>Dart</code> <code>Supabase</code></sub><br/>
-<sub><a href="https://spend-smart-expensemanager.vercel.app">Live</a> · <a href="https://github.com/shabii804/Spend-Smart">Code</a></sub>
+<sub><a href="https://spend-smart-expensemanager.vercel.app">Live</a> · <a href="https://github.com/shoaibarshad80/Spend-Smart">Code</a></sub>
 </td>
 <td align="center" valign="top" width="270">
 <b>📄 PrivyPDF</b><br/>
 <sub>32 privacy-first PDF tools in your browser</sub><br/>
 <sub><code>HTML</code> <code>JavaScript</code></sub><br/>
-<sub><a href="https://github.com/shabii804/Converter-tool">Code</a></sub>
+<sub><a href="https://github.com/shoaibarshad80/Converter-tool">Code</a></sub>
 </td>
 <td align="center" valign="top" width="270">
 <b>🏫 School Management</b><br/>
 <sub>Desktop app built with OOP (mini FYP)</sub><br/>
 <sub><code>Java</code> <code>Swing</code></sub><br/>
-<sub><a href="https://github.com/shabii804/School-Mangment-System-Mini-FYP-">Code</a></sub>
+<sub><a href="https://github.com/shoaibarshad80/School-Mangment-System-Mini-FYP-">Code</a></sub>
 </td>
 </tr>
 <tr>
@@ -56,19 +56,19 @@ Remote intern at **Developer Hub Corporation** · Open to internships, freelance
 <b>🛍️ E-Shop Website</b><br/>
 <sub>eCommerce frontend with Bootstrap UI</sub><br/>
 <sub><code>React</code> <code>Bootstrap</code></sub><br/>
-<sub><a href="https://github.com/shabii804/E-Shop-Website">Code</a></sub>
+<sub><a href="https://github.com/shoaibarshad80/E-Shop-Website">Code</a></sub>
 </td>
 <td align="center" valign="top" width="270">
 <b>👗 LuxeHer Fashion</b><br/>
 <sub>Luxury fashion e-commerce website</sub><br/>
 <sub><code>HTML</code> <code>CSS</code></sub><br/>
-<sub><a href="https://fashion-web-seven-peach.vercel.app">Live</a> · <a href="https://github.com/shabii804/Fashion-Web">Code</a></sub>
+<sub><a href="https://fashion-web-seven-peach.vercel.app">Live</a> · <a href="https://github.com/shoaibarshad80/Fashion-Web">Code</a></sub>
 </td>
 <td align="center" valign="top" width="270">
 <b>🧩 Nexus Project</b><br/>
 <sub>Internship project on Vercel</sub><br/>
 <sub><code>TypeScript</code></sub><br/>
-<sub><a href="https://nexus-project-by-shoaib.vercel.app">Live</a> · <a href="https://github.com/shabii804/Nexus-project">Code</a></sub>
+<sub><a href="https://nexus-project-by-shoaib.vercel.app">Live</a> · <a href="https://github.com/shoaibarshad80/Nexus-project">Code</a></sub>
 </td>
 </tr>
 </table>
@@ -76,10 +76,10 @@ Remote intern at **Developer Hub Corporation** · Open to internships, freelance
 <details>
 <summary><sub><b>More academic projects</b></sub></summary>
 <sub>
-🏥 <a href="https://github.com/shabii804/Hospital-Management-System">Hospital Management System</a> (C++, data structures) ·
-🎓 <a href="https://github.com/shabii804/Student-Managment-in-Java-GUI-using-OOP">Student Management</a> (Java GUI, OOP) ·
-📟 <a href="https://github.com/shabii804/School-Mangment-System-C-">School Management</a> (C++ console) ·
-📱 <a href="https://github.com/shabii804/FlutterTasks">FlutterTasks</a> (mobile class tasks)
+🏥 <a href="https://github.com/shoaibarshad80/Hospital-Management-System">Hospital Management System</a> (C++, data structures) ·
+🎓 <a href="https://github.com/shoaibarshad80/Student-Managment-in-Java-GUI-using-OOP">Student Management</a> (Java GUI, OOP) ·
+📟 <a href="https://github.com/shoaibarshad80/School-Mangment-System-C-">School Management</a> (C++ console) ·
+📱 <a href="https://github.com/shoaibarshad80/FlutterTasks">FlutterTasks</a> (mobile class tasks)
 </sub>
 </details>
 
@@ -93,7 +93,7 @@ Remote intern at **Developer Hub Corporation** · Open to internships, freelance
 <img src="assets/weekday.svg" width="100%" alt="Most productive day" />
 <img src="assets/languages.svg" width="100%" alt="Most used languages" />
 <img src="assets/trophies.svg" width="100%" alt="Achievements" />
-<img src="https://raw.githubusercontent.com/shabii804/shabii804/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/shoaibarshad80/shoaibarshad80/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
 <img src="assets/h-connect.svg" width="100%" alt="Let's Connect" />
 
@@ -101,6 +101,6 @@ Remote intern at **Developer Hub Corporation** · Open to internships, freelance
 
 <a href="https://linkedin.com/in/shoaib-arshad-24200339b"><img src="assets/social-linkedin.svg" width="40" alt="LinkedIn" /></a>&nbsp;
 <a href="https://shoaibarshad-seven.vercel.app"><img src="assets/social-portfolio.svg" width="40" alt="Portfolio" /></a>&nbsp;
-<a href="https://github.com/shabii804"><img src="assets/social-github.svg" width="40" alt="GitHub" /></a>
+<a href="https://github.com/shoaibarshad80"><img src="assets/social-github.svg" width="40" alt="GitHub" /></a>
 
 </div>
