@@ -8,6 +8,8 @@
 <a href="https://instagram.com/shoaib_arshad80"><img src="assets/social-instagram.svg" width="40" alt="Instagram" /></a>&nbsp;
 <a href="https://facebook.com/profile.php?id=61594993012281"><img src="assets/social-facebook.svg" width="40" alt="Facebook" /></a>
 
+<img src="https://komarev.com/ghpvc/?username=shoaibarshad80&label=Profile+Views&color=0366d6&style=flat-square" alt="Profile views" />
+
 <img src="assets/h-about.svg" width="100%" alt="About Me" />
 
 **5th-semester BS Software Engineering** student at **Riphah International University, Islamabad** · **4.0 CGPA**<br/>
